@@ -61,13 +61,11 @@ final class MenuBarController: NSObject, NSMenuDelegate {
         button?.image?.isTemplate = true
         button?.setAccessibilityLabel("XClose: \(state.title)")
         button?.appearsDisabled = state != .operational
-        if model.updates.pendingUpdateVersion == nil { button?.toolTip = "XClose — \(state.title)" }
     }
 
     private func showUpdateBadge(_ version: String?) {
         updateBadge.isHidden = version == nil
         updateBadge.layer?.backgroundColor = NSColor.controlAccentColor.cgColor
-        statusItem.button?.toolTip = version.map { "XClose — Update \($0) available" } ?? "XClose — \(model.state.title)"
     }
 
     private static func dot(_ color: NSColor) -> NSImage {

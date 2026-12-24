@@ -3,6 +3,10 @@
 All notable changes to XClose are listed here. Each release's section is
 shown to users in the update window, so write it for them.
 
+## 1.0.3
+
+- Removed the menu-bar hover tooltip ("XClose — Active") that could pop up randomly.
+
 ## 1.0.2
 
 - Settings › About now shows a clean version number (for example "Version 1.0.2").
